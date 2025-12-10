@@ -1,0 +1,23 @@
+body {
+  font-family: Arial;
+  padding: 40px;
+}
+
+input {
+  padding: 8px;
+  width: 250px;
+}
+
+.progress {
+  width: 250px;
+  height: 10px;
+  background: #ddd;
+  margin: 15px 0;
+}
+
+#progress-bar {
+  height: 100%;
+  width: 0%;
+  background: red;
+  transition: 0.3s;
+}
